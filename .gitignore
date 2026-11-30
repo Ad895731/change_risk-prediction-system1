@@ -8,6 +8,9 @@ __pycache__/
 .env
 .env.*
 !.env.example
+.envrc
+*.local
+*.secret
 venv/
 .venv/
 env/
@@ -17,20 +20,39 @@ venv.bak/
 *.pem
 *.key
 
-# Large Datasets (ApacheJIT Zenodo downloads ~100MB+)
+# Large Datasets & Partial Downloads (ApacheJIT Zenodo downloads ~100MB+)
 data/apachejit/*.csv
 data/apachejit/*.zip
+data/apachejit/*.part
 data/apachejit/*.tar.gz
 data/apachejit/*.parquet
 data/synthetic/*.csv
 *.csv
+*.zip
+*.part
+*.tar.gz
+*.parquet
+
+# Local Databases, Logs & Temp Files
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+*.bak
 
 # ML Model Pickles & Serialized Artifacts
 *.joblib
 *.pkl
 *.pickle
+*.onnx
+*.h5
 ml_pipeline/artifacts/*.joblib
 ml_pipeline/artifacts/*.pkl
+ml_pipeline/artifacts/*.pickle
+
+# Jupyter Checkpoints
+.ipynb_checkpoints/
 
 # Testing & Coverage Caches
 .pytest_cache/
