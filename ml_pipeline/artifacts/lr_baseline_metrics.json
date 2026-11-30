@@ -1,0 +1,178 @@
+{
+  "model_name": "logistic_regression_balanced",
+  "solver": "lbfgs",
+  "converged": true,
+  "n_iter": 31,
+  "max_iter": 1000,
+  "intercept": -0.3763363249887878,
+  "train_metrics": {
+    "n_samples": 44834,
+    "positive_count": 22421,
+    "positive_rate_baseline": 0.5000892180041933,
+    "pr_auc": 0.826943108541164,
+    "pr_auc_lift": 1.6535911568767918,
+    "log_loss": 0.5170701390173748,
+    "brier_score": 0.1723134735898978,
+    "recall_at_80_precision": {
+      "target_precision": 0.8,
+      "recall": 0.6254850363498505,
+      "achieved_precision": 0.8,
+      "threshold": 0.6108984171986394,
+      "flagged_count": 17530
+    },
+    "recall_at_50_precision": {
+      "target_precision": 0.5,
+      "recall": 1.0,
+      "achieved_precision": 0.5000892180041933,
+      "threshold": 0.023875684863651214,
+      "flagged_count": 44834
+    },
+    "threshold_high_risk": {
+      "threshold": 0.45,
+      "tn": 15453,
+      "fp": 6960,
+      "fn": 4771,
+      "tp": 17650,
+      "precision": 0.7171881349045104,
+      "recall": 0.7872084206770439,
+      "f1": 0.7505687737875019,
+      "flagged_rate": 0.5489137707989472
+    },
+    "threshold_0_50": {
+      "threshold": 0.5,
+      "tn": 16605,
+      "fp": 5808,
+      "fn": 5762,
+      "tp": 16659,
+      "precision": 0.7414875150220324,
+      "recall": 0.7430087864056019,
+      "f1": 0.742247371235074,
+      "flagged_rate": 0.5011152250524156
+    }
+  },
+  "test_metrics": {
+    "n_samples": 30111,
+    "positive_count": 5818,
+    "positive_rate_baseline": 0.19321842516024043,
+    "pr_auc": 0.624826076692592,
+    "pr_auc_lift": 3.233781023597566,
+    "log_loss": 0.523325034261869,
+    "brier_score": 0.17567057088781537,
+    "recall_at_80_precision": {
+      "target_precision": 0.8,
+      "recall": 0.2603987624613269,
+      "achieved_precision": 0.8003169572107766,
+      "threshold": 0.8829048024732195,
+      "flagged_count": 1893
+    },
+    "recall_at_50_precision": {
+      "target_precision": 0.5,
+      "recall": 0.680474389824682,
+      "achieved_precision": 0.5,
+      "threshold": 0.636805312569638,
+      "flagged_count": 7918
+    },
+    "threshold_high_risk": {
+      "threshold": 0.45,
+      "tn": 16130,
+      "fp": 8163,
+      "fn": 911,
+      "tp": 4907,
+      "precision": 0.3754399387911247,
+      "recall": 0.8434169817806807,
+      "f1": 0.5195891571368064,
+      "flagged_rate": 0.434060642290193
+    },
+    "threshold_0_50": {
+      "threshold": 0.5,
+      "tn": 17352,
+      "fp": 6941,
+      "fn": 1107,
+      "tp": 4711,
+      "precision": 0.4043082732578098,
+      "recall": 0.8097284290134067,
+      "f1": 0.5393245563823698,
+      "flagged_rate": 0.38696821759489886
+    }
+  },
+  "odds_ratios": [
+    {
+      "feature": "fix",
+      "beta": 1.868882059464573,
+      "odds_ratio": 6.481046922732961,
+      "direction": "increases_risk"
+    },
+    {
+      "feature": "la",
+      "beta": 1.4682586954918937,
+      "odds_ratio": 4.341668388227162,
+      "direction": "increases_risk"
+    },
+    {
+      "feature": "ld",
+      "beta": 0.6200571284168789,
+      "odds_ratio": 1.8590342424959732,
+      "direction": "increases_risk"
+    },
+    {
+      "feature": "nuc",
+      "beta": 0.5434466399115152,
+      "odds_ratio": 1.7219315241476085,
+      "direction": "increases_risk"
+    },
+    {
+      "feature": "aexp",
+      "beta": -0.4719894816384772,
+      "odds_ratio": 0.623760073817207,
+      "direction": "decreases_risk"
+    },
+    {
+      "feature": "ndev",
+      "beta": -0.4033076968832836,
+      "odds_ratio": 0.6681064934073098,
+      "direction": "decreases_risk"
+    },
+    {
+      "feature": "arexp",
+      "beta": 0.4021622628746201,
+      "odds_ratio": 1.4950539047395854,
+      "direction": "increases_risk"
+    },
+    {
+      "feature": "ns",
+      "beta": 0.33861553892876306,
+      "odds_ratio": 1.4030038411504984,
+      "direction": "increases_risk"
+    },
+    {
+      "feature": "nf",
+      "beta": -0.2457188728804922,
+      "odds_ratio": 0.7821420753697628,
+      "direction": "decreases_risk"
+    },
+    {
+      "feature": "ent",
+      "beta": 0.1095313212276454,
+      "odds_ratio": 1.1157550172047552,
+      "direction": "increases_risk"
+    },
+    {
+      "feature": "age",
+      "beta": 0.10323827695157553,
+      "odds_ratio": 1.108755568500111,
+      "direction": "increases_risk"
+    },
+    {
+      "feature": "nd",
+      "beta": -0.07144687373728731,
+      "odds_ratio": 0.931045739261535,
+      "direction": "decreases_risk"
+    },
+    {
+      "feature": "asexp",
+      "beta": 0.02189589825366145,
+      "odds_ratio": 1.0221373726462155,
+      "direction": "increases_risk"
+    }
+  ]
+}
